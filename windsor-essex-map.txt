@@ -1,0 +1,47 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Windsor" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-83.111, 42.319],
+          [-82.996, 42.319],
+          [-82.996, 42.239],
+          [-83.111, 42.239],
+          [-83.111, 42.319]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Kingsville" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-82.835, 42.123],
+          [-82.674, 42.123],
+          [-82.674, 42.003],
+          [-82.835, 42.003],
+          [-82.835, 42.123]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Essex" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-82.925, 42.185],
+          [-82.80, 42.185],
+          [-82.80, 42.090],
+          [-82.925, 42.090],
+          [-82.925, 42.185]
+        ]]
+      }
+    }
+  ]
+}
